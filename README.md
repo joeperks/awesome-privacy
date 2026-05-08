@@ -44,3 +44,4 @@ http://www.foreveryone.net/
 
 ## Misc.
 https://github.com/redecentralize/alternative-internet  
+[InstaPV](https://www.instapv.ai/) - anonymous Instagram viewer for public stories, posts, reels and highlights, no login required
