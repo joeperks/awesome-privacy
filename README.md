@@ -30,6 +30,7 @@ https://petsymposium.org/
 http://maidsafe.net/  
 http://umbra.shadowproject.io  
 https://urbit.org/  
+https://altworthy.com/  
 ### Email
 https://mailbox.org/en/  
 https://protonmail.com/  
